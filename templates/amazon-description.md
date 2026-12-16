@@ -24,7 +24,7 @@ Fill in the bracketed fields. Replace every [BRACKETED] placeholder with your ow
 
 ## About the Author
 
-[Your name] is [your credential or role] and the founder of Asdale Dynamics, LLC. [One sentence about why you wrote this book. Example: "He wrote this book because every AI guide he found talked over beginners instead of talking to them."]
+[Your name] is [your credential or role]. [Optional: founder of your company or imprint.] [One sentence about why you wrote this book. Example: "He wrote this book because every AI guide he found talked over beginners instead of talking to them."]
 
 Learn more at [your website].
 
